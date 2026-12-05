@@ -1,13 +1,15 @@
 
-{
-  "relation": [
-    "delegate_permission/common.handle_all_urls"
-  ],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.alghozaly_inc.twa",
-    "sha256_cert_fingerprints": [
-      "ED:09:CF:E7:B3:0F:9B:26:C2:A6:48:38:5E:1C:36:D4:FD:36:B0:08:66:7E:B7:3D:06:B5:2C:6A:64:5F:49:6C"
-    ]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.alghozaly_inc.twa",
+      "sha256_cert_fingerprints": [
+        "ED:09:CF:E7:B3:0F:9B:26:C2:A6:48:38:5E:1C:36:D4:FD:36:B0:08:66:7E:B7:3D:06:B5:2C:6A:64:5F:49:6C"
+      ]
+    }
   }
-}
+]
